@@ -23,7 +23,7 @@ const slots = {
 
 export const adsConfig = {
   network: 'adsterra' as const,
-  enabled: true,
+  enabled: false,
   invokeBase: '',
   /** Site-wide full script URL. A slot `scriptSrc` overrides this. */
   scriptSrc: 'https://bauval.org/21/fcf6a95cfcc7af2cfde360dcf6850bb4',
